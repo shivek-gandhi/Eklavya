@@ -108,17 +108,7 @@ Dev jointly handled the financial comparison requirement with Sourabh Sahu. Thei
 Sourabh jointly handled the financial comparison requirement with Dev Goel. Their shared R1 work covers presenting comparable metrics through interactive charts and tables with original report-page citations. His R1 responsibility includes ensuring the dashboard communicates financial values, units and year selections clearly.
 
 AI assistance: ChatGPT generated and debugged substantial portions of the implementation using the supplied brief, roadmap and PDFs. Core statement pages were visually inspected, data extracted, regression tests executed, and UI DOM smoke-tested during the assisted build. The team should verify the individual responsibility descriptions against actual work before committing; no AI-generated code is attributed solely to an individual. The supplied roadmap is credited as a design reference; open-source packages are credited by name in requirements. No copied project or other team code was used in the assisted build.
-
-## Submission
-
-`REPORT.md` contains a 300-word technical report (body, excluding title). The brief contains contradictory freeze times (4 PM and 6:30 PM); confirm with organizers and submit by the earlier deadline. The supplied project snapshot is not a record of three team hackathon checkpoints. Preserve genuine commits and do not backdate or fabricate checkpoints. Commit the updated README and REPORT.md to your actual team repository and push the current branch to GitHub.
-
-```powershell
-git status
-git add README.md REPORT.md
-git commit -m "Finalize submission documentation"
-git push
-```
+.
 
 If the folder was extracted from a ZIP and is not a Git working tree, copy these two documents into the actual team repository first. The bundled snapshot is not a live GitHub repository. The PDFs and database are ignored by Git; provide the source PDFs to anyone reproducing the application, as described in the source register.
 
