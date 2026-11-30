@@ -1,0 +1,41 @@
+[
+  {
+    "company": "TCS",
+    "filename": "AR_29263_TCS_2025_2026_A_17427580_15052026234830.pdf",
+    "title": "TCS Integrated Annual Report 2025-26",
+    "sha256": "d0bdc7fe1ae741b07bb76a158019cae05ab18abd2c2eeda43177d367bef24eb8",
+    "pages": 361,
+    "usable": 359,
+    "flagged": "[2, 3]",
+    "chunks": 1253,
+    "filing_date": "2026-05-15",
+    "source_url": "https://www.tcs.com/",
+    "download_date": null
+  },
+  {
+    "company": "Infosys",
+    "filename": "AR_29313_INFY_2025_2026_U_8985411_30052026200413.pdf",
+    "title": "Infosys Integrated Annual Report 2025-26",
+    "sha256": "4fc4a071157f446bfc96f71763159122059c9881870e245cb9383069906bf3e8",
+    "pages": 384,
+    "usable": 381,
+    "flagged": "[2, 33, 384]",
+    "chunks": 1505,
+    "filing_date": "2026-05-30",
+    "source_url": "https://www.infosys.com/investors/reports-filings/annual-report/annual/documents/infosys-ar-26.pdf",
+    "download_date": null
+  },
+  {
+    "company": "Wipro",
+    "filename": "AR_29427_WIPRO_2025_2026_A_8877705_22062026190140.pdf",
+    "title": "Wipro Integrated Annual Report 2025-26",
+    "sha256": "48f0612b11ccd1883d229d9c6ae3fcc0de65c6ae6bc6034b562884ecbbd5afd9",
+    "pages": 561,
+    "usable": 558,
+    "flagged": "[14, 559, 560]",
+    "chunks": 1869,
+    "filing_date": "2026-06-22",
+    "source_url": "https://www.wipro.com/investors/annual-reports/",
+    "download_date": null
+  }
+]
